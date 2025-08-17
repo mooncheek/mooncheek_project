@@ -1,0 +1,19 @@
+{
+  "name": "MOONCHEEK",
+  "symbol": "MOONCHEEK",
+  "description": "The cheekiest meme token on Solana 🍑🌕",
+  "image": "https://mooncheek.github.io/mooncheek_project/logo.png",
+  "extensions": {
+    "website": "https://mooncheek.github.io/mooncheek_project/",
+    "twitter": "https://twitter.com/mooncheek69"
+  },
+  "properties": {
+    "files": [
+      {
+        "uri": "https://mooncheek.github.io/mooncheek_project/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
